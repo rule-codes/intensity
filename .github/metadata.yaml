@@ -1,0 +1,9 @@
+description: "Intensity for Swift: power per area, in watts per square metre, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
