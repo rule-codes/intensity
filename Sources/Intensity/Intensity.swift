@@ -1,4 +1,3 @@
-/// Intensity: power through a surface, per area, stored in watts per square metre.
 public enum Intensity {}
 
 extension Intensity: Quantity.Kind {
@@ -6,6 +5,5 @@ extension Intensity: Quantity.Kind {
 }
 
 extension Intensity {
-    /// An amount of intensity, its scalar in watts per square metre.
     public typealias Value<Scalar> = Tagged<Intensity, Scalar>
 }
