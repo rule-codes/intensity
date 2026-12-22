@@ -1,10 +1,31 @@
 # intensity
 
-Use this package when a value is intensity: power through a surface, per area. Start from `Intensity`, a kind of quantity of quantity, and make an amount with `Intensity.amount(_:)`; it is a `Intensity.Value<Scalar>`, a `Tagged<Intensity, Scalar>`.
+Use this package when a value is intensity: power through a surface, per area.
 
-## Laws
+Class: atom.
 
-- An amount of intensity is stored in watts per square metre, the coherent SI unit, and is laid out exactly as its scalar.
-- Its dimension is mass: 1, time: -3 (exponents of the base dimensions).
-- Amounts of intensity add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- A power over an area is an intensity, and an intensity times an area is a power.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/intensity", branch: "main")`
+- `.product(name: "Intensity", package: "intensity")`
+
+## Products
+
+- `Intensity` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Intensity
+
+- `Intensity` (enum)
+- `Intensity.Value` (typealias)
