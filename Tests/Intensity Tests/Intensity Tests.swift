@@ -15,8 +15,8 @@ extension `Intensity Tests` {
     }
 
     @Suite struct `An intensity is a power over an area` {
-        @Test func `Its dimension balances`() {
-            #expect(Intensity.dimension == Power.dimension / Space::Space.Area<Space.Physical>.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Intensity.dimension == Power.dimension / Space::Space.Area<Space.Physical>.dimension)
         }
 
         @Test func `A power over an area, and back`() {
